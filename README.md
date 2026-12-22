@@ -4,7 +4,7 @@
 
 Detects and blocks prompt injections, jailbreaks, AI-generated phishing, malware, deepfakes, and API abuse — with a hybrid heuristic + ML pipeline, no GPU required.
 
-[![Tests](https://img.shields.io/badge/tests-39%20passed-brightgreen)](#-running-tests)
+[![CI](https://github.com/cdelhierro5/ai-security-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/cdelhierro5/ai-security-shield/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)]()
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
